@@ -1,0 +1,109 @@
+.Header{
+    width: 100%;
+    height:75px;
+
+    display:flex;
+
+    align-items: center;
+    gap:160px;
+    
+}
+
+.wrapper{
+    width:1370px;
+    margin: 0 auto;
+}
+
+.Text1{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color:rgb(19, 161, 102);
+    font-size:20px;
+
+}
+.Text{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size:15px;
+
+}
+.TextDef{
+    display:flex;
+    gap:80px;
+}
+.TextReg{
+    display:flex;
+    gap:50px;
+    margin-left:200px;
+    align-items: center;
+}
+.Text2{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size:15px;
+
+}
+.Block{
+    background-color:rgb(19, 161, 102);
+    height:50px;
+    width:180px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+}
+.Text3{
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size:15px;
+
+}
+.kartinka{
+    height: 15%;
+    width:100%;
+}
+.imge{
+    display: flex;
+    align-items: center;
+    width:100%;
+    height:900px;
+    background-image:url(01.jpg)
+    
+}
+h1,h2{
+    color:rgb(19, 161, 102)
+}
+h1{
+    font-size:55px;
+}
+h2{
+    font-size: 55px;
+}
+.TextIMGblock{
+    line-height: 10px;
+
+}
+.TextIMGblock2{
+    margin-top:50px;
+    line-height:10px;
+}
+.fon{
+    margin-top:150px;
+    height:1500px;
+    width:100%;
+    
+}
+.TextBlock{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    line-height: 30px;
+}
+.HIW{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    line-height:10px;
+}
+.Ba{
+    font-size: 20px;
+    max-width: 750px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    display: inline-block;
+}
